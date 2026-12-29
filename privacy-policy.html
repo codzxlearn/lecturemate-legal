@@ -97,7 +97,7 @@ and app version), kept in server logs for security and troubleshooting</li>
 <p>We do <strong>not</strong> use advertising IDs, do not show ads, and do not track you across other apps or
 websites.</p>
 <h3>2.4 Payment information</h3>
-<p>Payments are processed by <strong>Razorpay</strong> or <strong>Google Play</strong>. We receive only the order and payment
+<p>Payments are processed by <strong>our payment providers</strong>. We receive only the order and payment
 IDs, amount, status and time. <strong>We never receive or store your card number, UPI PIN, bank details or
 wallet credentials.</strong></p>
 <h3>2.5 Microphone permission</h3>
@@ -113,88 +113,43 @@ a &quot;recording&quot; notification is shown for the whole time. You can stop a
 <li>keep the Service secure, prevent fraud and abuse, and fix errors;</li>
 <li>comply with law.</li>
 </ol>
-<p>We do <strong>not</strong> sell your personal data, and we do <strong>not</strong> use your recordings, notes or other
-content to train our own AI models. The AI model providers that write your notes (through
-OpenRouter, see section 5) may keep the text sent to them and <strong>may use it to train or improve
-their models</strong>, under their own terms. We do not promise that your content will not be used in
-this way.</p>
+<p>We do <strong>not</strong> sell your personal data. We use AI to process your content, and your content may be
+used to train AI models (see section 4).</p>
 <h2>4. How your lecture is processed</h2>
 <ol>
 <li>Audio is recorded on your phone in short parts and uploaded to our secure cloud storage.</li>
 <li>Our processing server lightly cleans the audio and sends it to our <strong>speech-to-text provider</strong>
 to produce a transcript and separate the main speaker (the professor) from other voices.</li>
 <li>The transcript is sent to <strong>AI language-model providers</strong> to write your notes, formula sheet,
-diagrams and quizzes. Short topic keywords may be used to look up <strong>public pictures on Wikimedia
-Commons</strong> for your notes.</li>
+diagrams and quizzes. Short topic keywords (never personal data) may be used to look up <strong>public pictures</strong> for
+your notes.</li>
 <li>Results are saved to your account and shown only to you.</li>
 </ol>
 <p>Only the content needed for each step is sent. Providers receive it to perform the service for us.</p>
-<h2>5. Who we share data with</h2>
-<p>We share data only with service providers who help us run LectureMate, and only for that purpose:</p>
-<div class="table"><table>
-<thead>
-<tr>
-<th>Provider</th>
-<th>What they receive</th>
-<th>Purpose</th>
-<th>Location</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Supabase</strong></td>
-<td>Account data, content, files</td>
-<td>Database, file storage, sign-in, server functions</td>
-<td>Japan (Tokyo region)</td>
-</tr>
-<tr>
-<td><strong>GitHub (Actions)</strong></td>
-<td>Audio, transcripts, slides while being processed</td>
-<td>Runs our processing server</td>
-<td>United States</td>
-</tr>
-<tr>
-<td><strong>Sarvam AI</strong></td>
-<td>Lecture audio</td>
-<td>Speech-to-text and speaker separation</td>
-<td>India</td>
-</tr>
-<tr>
-<td><strong>OpenRouter</strong> and the AI model providers it routes to</td>
-<td>Transcripts and slide text</td>
-<td>Writing notes, formula sheets, diagrams and quizzes</td>
-<td>United States and other countries</td>
-</tr>
-<tr>
-<td><strong>Wikimedia Commons</strong></td>
-<td>Short topic keywords only (no personal data)</td>
-<td>Public pictures for notes</td>
-<td>United States</td>
-</tr>
-<tr>
-<td><strong>Google</strong> (Gmail SMTP, Firebase Cloud Messaging, Google Sign-In, Google Play)</td>
-<td>Email address, push token, sign-in data, purchase data</td>
-<td>Emails, push notifications, sign-in, in-app payments</td>
-<td>Global</td>
-</tr>
-<tr>
-<td><strong>Expo</strong></td>
-<td>Push token and notification text</td>
-<td>Delivering push notifications</td>
-<td>United States</td>
-</tr>
-<tr>
-<td><strong>Razorpay</strong></td>
-<td>Order amount and the payment details you enter on Razorpay</td>
-<td>Payments</td>
-<td>India</td>
-</tr>
-</tbody></table></div>
-<p>Some AI model providers may keep the text sent to them for a limited time under their own terms.
-Some providers of free AI models may also use the text to improve their models under their own terms.</p>
+<p><strong>Use of AI and AI training.</strong> LectureMate uses artificial intelligence (AI) to process your
+recordings, slides and lectures. Your content may also be used to <strong>train or improve AI models</strong>,
+by us or by the AI providers that process it. By creating an account, using the Service or buying
+a plan, you agree to this.</p>
+<h2>5. What we do with your data</h2>
+<p>We use trusted service providers to run LectureMate. Your data goes through these steps, and at
+each step only the data needed for that step is used:</p>
+<ol>
+<li><strong>Storage:</strong> your account details, recordings, slides, transcripts and notes are kept in our
+secure cloud database and file storage.</li>
+<li><strong>Processing:</strong> our processing server prepares your audio and slides for the next steps.</li>
+<li><strong>Speech-to-text:</strong> your audio is turned into a written transcript, and the main speaker is
+separated from other voices.</li>
+<li><strong>Notes:</strong> AI writes your notes, formula sheet, diagrams and quizzes from the transcript or
+slides.</li>
+<li><strong>Delivery:</strong> results are saved to your account and shown only to you; emails and notifications
+tell you when they are ready.</li>
+<li><strong>Payments:</strong> payments are handled by our payment providers. We do not see or store your full
+card or bank details.</li>
+</ol>
 <p>We may also disclose data <strong>if required by law</strong>, a court order or a government authority, or to
 protect the rights, safety and property of our users or of LectureMate.</p>
 <h2>6. International transfers</h2>
-<p>Your data is stored and processed outside India (see the table above), as permitted under the
+<p>Some of our service providers store or process data outside India, as permitted under the
 DPDP Act. We choose providers with strong security and contractual protections.</p>
 <h2>7. How long we keep data</h2>
 <div class="table"><table>
@@ -218,7 +173,7 @@ DPDP Act. We choose providers with strong security and contractual protections.<
 </tr>
 <tr>
 <td><strong>Bills and payment records</strong></td>
-<td>Until you delete your account. Razorpay and Google Play keep their own payment records under their legal obligations.</td>
+<td>Until you delete your account. Our payment providers keep their own payment records under their legal obligations.</td>
 </tr>
 <tr>
 <td><strong>Server logs</strong></td>
@@ -240,7 +195,7 @@ reply within 30 days.</p>
 <h2>9. Deleting your account</h2>
 <p><strong>Profile → Delete account</strong> permanently deletes your account, profile, recordings, slides,
 transcripts, notes, formula sheets, quizzes, notifications and push tokens, and signs you out
-everywhere, together with your bills in the app. This cannot be undone. Razorpay and Google Play keep their own payment records.</p>
+everywhere, together with your bills in the app. This cannot be undone. Our payment providers keep their own payment records.</p>
 <p>You can also request deletion without the app: see <a href="delete-account.html">Delete your LectureMate account</a>.</p>
 <h2>10. Security</h2>
 <ul>
@@ -252,14 +207,15 @@ everywhere, together with your bills in the app. This cannot be undone. Razorpay
 </ul>
 <p>No system is perfectly secure. If a personal data breach affects you, we will inform you and the
 Data Protection Board of India as the law requires.</p>
-<h2>11. Children</h2>
+<h2>11. Children and advertising</h2>
 <p>LectureMate is a study tool for students. It has no adult content and no features meant only for
-adults. We do not show advertising, and we do not track or target advertising at anyone, including
-children.</p>
+adults.</p>
+<p><strong>Advertising:</strong> there are no ads in LectureMate today. We may show ads in the future; if we do, we
+will update this Policy first. We will <strong>never</strong> show adult ads, and we will <strong>never</strong> use
+adult-targeted advertising in the app.</p>
 <h2>12. Grievance Officer</h2>
 <p>If you have a complaint about your data or this Policy, contact our Grievance Officer:</p>
-<p><strong>Chaitanya Surendra Bulakh</strong>, Grievance Officer, Lecturemate Technologies<br>B-116, LN City, Gandhi Nagar, Airport Road, Indore, Madhya Pradesh 453112<br>
-Email: <strong><a href="mailto:bulakhchaitanya@gmail.com">bulakhchaitanya@gmail.com</a></strong> (subject: &quot;Grievance&quot;)</p>
+<p><strong>Chaitanya Surendra Bulakh</strong>, Grievance Officer, Lecturemate Technologies<br>B-116, LN City, Gandhi Nagar, Airport Road, Indore, Madhya Pradesh 453112<br>Email: <strong><a href="mailto:bulakhchaitanya@gmail.com">bulakhchaitanya@gmail.com</a></strong> (subject: &quot;Grievance&quot;)</p>
 <p>We acknowledge complaints within 48 hours and resolve them within 30 days.</p>
 <h2>13. Changes to this Policy</h2>
 <p>We may update this Policy. If a change is important, we will tell you in the app or by email before
